@@ -166,7 +166,7 @@ export const PlayStage: React.FC<PlayStageProps> = ({
       const drawerHalf = Math.min(168, Math.max(105, Math.round(w * 0.145)));
       manager.setViewOffsetShift(drawerHalf, 0);
     } else {
-      manager.setViewOffsetShift(0, 82);
+      manager.setViewOffsetShift(0, 98);
     }
   }, []);
 
@@ -856,7 +856,7 @@ export const PlayStage: React.FC<PlayStageProps> = ({
       {drawerOpen && (
         <aside
           id="side-action-drawer"
-          className="pointer-events-none fixed sm:absolute z-20 bottom-[78px] inset-x-2 sm:inset-x-auto sm:right-3 sm:top-[64px] lg:top-[76px] sm:bottom-[88px] sm:w-[264px] md:w-[316px] max-h-[42vh] sm:max-h-none flex flex-col justify-end sm:justify-center"
+          className="pointer-events-none fixed sm:absolute z-20 bottom-[136px] inset-x-2 sm:inset-x-auto sm:right-3 sm:top-[64px] lg:top-[76px] sm:bottom-[146px] sm:w-[264px] md:w-[316px] max-h-[38vh] sm:max-h-none flex flex-col justify-end sm:justify-center"
         >
           {/* 1. FEED TRAY (3 Authentic Indian Habitat Foods — vertical cards on right side!) */}
           {openTray === 'feed' && (
@@ -1179,9 +1179,9 @@ export const PlayStage: React.FC<PlayStageProps> = ({
         </aside>
       )}
 
-      {/* FLOATING TALKING-TOM / TALKING-CACTUS DIRECT VOICE WIDGET (Centered above dock on phones, bottom-left on tablets/laptops) */}
+      {/* FLOATING TALKING-TOM / TALKING-CACTUS DIRECT VOICE WIDGET (Centered above lifted dock on phones, bottom-left on tablets/laptops) */}
       <div
-        className={`pointer-events-none absolute inset-x-0 sm:inset-x-auto sm:left-3 md:left-4 bottom-[78px] sm:bottom-24 z-20 flex justify-center sm:justify-start px-2 sm:px-0 transition-opacity duration-200 ${
+        className={`pointer-events-none absolute inset-x-0 sm:inset-x-auto sm:left-3 md:left-4 bottom-[136px] sm:bottom-[142px] z-20 flex justify-center sm:justify-start px-2 sm:px-0 transition-opacity duration-200 ${
           drawerOpen ? 'hidden sm:flex' : 'flex'
         }`}
       >
@@ -1275,8 +1275,8 @@ export const PlayStage: React.FC<PlayStageProps> = ({
         </div>
       </div>
 
-      {/* BOTTOM TACTILE KID CONTROL DOCK (Fits all 6 buttons on 360px phones + generous spacing on tablets/laptops) */}
-      <div className="pointer-events-none absolute bottom-0 inset-x-0 z-30 safe-bottom px-2 sm:px-3 flex justify-center">
+      {/* BOTTOM TACTILE KID CONTROL DOCK (Raised cleanly above host corner badges like Netlify on all screens!) */}
+      <div className="pointer-events-none absolute bottom-[62px] sm:bottom-[58px] inset-x-0 z-30 pb-[env(safe-area-inset-bottom)] px-2 sm:px-3 flex justify-center">
         <div className="pointer-events-auto hud-glass rounded-[24px] sm:rounded-[28px] px-1.5 sm:px-3 py-1.5 sm:py-2 grid grid-cols-6 sm:flex items-center gap-1 sm:gap-2.5 w-full max-w-[440px] sm:w-auto sm:max-w-full">
           {/* 1. DIRECT TALKING-TOM / TALKING-CACTUS MIC BUTTON */}
           <div className="relative flex items-center justify-center">

@@ -192,7 +192,7 @@ export const SelectionPage: React.FC<SelectionPageProps> = ({
       </header>
 
       {/* CREATURE CARDS GRID (1-col phone, 2-col tablet, 3-col desktop) */}
-      <main className="w-full max-w-6xl mx-auto px-3.5 sm:px-6 pb-10 safe-bottom flex-1">
+      <main className="w-full max-w-6xl mx-auto px-3.5 sm:px-6 pb-24 safe-bottom flex-1">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
           {filteredCreatures.map((creature) => {
             const portrait = portraits[creature.id];
